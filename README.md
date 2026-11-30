@@ -8,6 +8,8 @@ Public, source-linked reporting for IICP's pre-1.0 integration and qualification
 
 Qualification asks whether the frozen candidate passes its declared finite set of support and edge-case assertions. It does not, by itself, establish independent interoperability, external certification or release readiness.
 
+For the September–November chronology, read [Engineering progress: original qualification and later development changes](reports/QUALITY-PROGRESS-2026-09-TO-2026-11.md). It separates the frozen candidate’s results from fixes merged afterward and explains what still requires successor qualification.
+
 ## What this repository owns
 
 This repository owns public reporting and its validation. It **does not own qualification acceptance**. Accepted counts are derived from the merged ledgers in the private `RobLe3/iicp.network` coordination repository and checked using that repository's existing validators.
